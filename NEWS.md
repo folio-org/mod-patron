@@ -1,4 +1,4 @@
-# 6.4.5 WIP
+# 6.4.5 2026-12-15
 * PUT /patron/{systemUserId} requires perm staging-users.external-system-id.put (MODPATRON-292)
 * Bump to Vertx 5.2.4, RMB 36.0.3, Netty 4.2.22 fixing vulns (MODPATRON-295)
 
