@@ -4,35 +4,30 @@
     "resources": [
       {
         "name": "cpu",
-        "value": "128",
+        "value": "64",
         "description": "CPU request/limit for container"
       },
       {
         "name": "memory",
-        "value": "512",
+        "value": "1024",
         "description": "Memory hard limit for container"
       },
       {
         "name": "memoryReservation",
-        "value": "460",
+        "value": "896",
         "description": "Memory reservation for container"
       }
     ],
     "java": [
       {
         "name": "xmx",
-        "value": "338m",
-        "description": "Maximum Java heap size (about 66% of the container memory limit, matching -XX:MaxRAMPercentage=66.0 in the module descriptor)"
+        "value": "768m",
+        "description": "Maximum Java heap size"
       },
       {
         "name": "MaxMetaspaceSize",
         "value": "128m",
         "description": "Maximum Java metaspace size"
-      },
-      {
-        "name": "MetaspaceSize",
-        "value": "88m",
-        "description": "Initial Java metaspace size"
       }
     ],
     "deployment": {
@@ -114,7 +109,7 @@
       },
       {
         "name": "ENV",
-        "value": null,
+        "value": "folio",
         "description": "Environment name",
         "type": "CONFIG",
         "essential": false
@@ -144,21 +139,16 @@
       },
       {
         "name": "memory",
-        "value": "1500",
+        "value": "1024",
         "description": "Memory hard limit for container"
       },
       {
         "name": "memoryReservation",
-        "value": "768",
+        "value": "512",
         "description": "Memory reservation for container"
       }
     ],
     "java": [
-      {
-        "name": "xms",
-        "value": "128m",
-        "description": "Initial Java heap size"
-      },
       {
         "name": "xmx",
         "value": "256m",
@@ -166,7 +156,7 @@
       },
       {
         "name": "MaxMetaspaceSize",
-        "value": "128m",
+        "value": "96m",
         "description": "Maximum Java metaspace size"
       }
     ],
